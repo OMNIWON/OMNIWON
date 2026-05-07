@@ -1,4 +1,33 @@
-## Hi there 👋
+
+# Hi, I'm Alonso 👋
+
+## About Me
+
+* Student learning Python and AI
+* Interested in software development, automation and technology
+* Currently improving programming and problem-solving skills
+* Future goal: become an AI engineer
+
+## Current Learning
+
+* Python
+* Git & GitHub
+* Artificial Intelligence basics
+* Linux fundamentals
+
+## Projects
+
+Coming soon...
+
+## Tools
+
+* Python
+* VS Code
+* GitHub
+
+## Contact
+
+Learning and building every day.
 
 <!--
 **OMNIWON/OMNIWON** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
